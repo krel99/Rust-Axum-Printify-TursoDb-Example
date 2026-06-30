@@ -26,5 +26,12 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let body: serde_json::Value = serde_json::from_str(&text)?;
     println!("{}", serde_json::to_string_pretty(&body)?);
 
+    let body: serde_json::Value = serde_json::from_str(&text)?;
+    let pretty = serde_json::to_string_pretty(&body)?;
+    println!("{pretty}");
+
+    std::fs::write("products.json", &pretty)?;
+    println!("(saved to products.json)");
+
     Ok(())
 }

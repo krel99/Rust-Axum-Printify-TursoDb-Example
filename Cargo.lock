@@ -159,6 +159,7 @@ version = "0.1.0"
 dependencies = [
  "dotenvy",
  "reqwest",
+ "serde",
  "serde_json",
  "tokio",
  "turso",
